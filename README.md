@@ -1,18 +1,7 @@
-ï»¿# Agentes no ContêÂ¡bil e no Financeiro êÂ· Caderno
+[![arckhe-arquiteto-agentes-contabil — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arquiteto-agentes-contabil/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+# Agentes no Contábil e no Financeiro · Caderno
 
+Caderno de profissão (formato v5, 3 aulas) do curso [Arquiteto de Trabalho com IA](https://linnoff88-dev.github.io/arckhe-arquiteto-agentes-contabil/pffia/): um processo do escritório contábil ou da área financeira especificado com agentes de IA, segregação de funções, chaves fora do alcance e governança escrita. Usa o [Kit do Arquiteto de Agentes](https://linnoff88-dev.github.io/arckhe-arquiteto-agentes-contabil/kit-arquiteto-agentes/) com o preset contábil.
 
-Caderno de profissêÂ£o (formato v5, 3 aulas) do curso [Arquiteto de Trabalho com IA](https://linnoff88-dev.github.io/ um processo do escritêÂ³rio contêÂ¡bil ou da êÂ¡rea financeira especificado com agentes de IA, segregaêÂ§êÂ£o de funêÂ§êÂµes, chaves fora do alcance e governanêÂ§a escrita. Usa o [Kit do Arquiteto de Agentes](https://linnoff88-dev.github.io/ com o preset contêÂ¡bil.
-
-Publicado em https://linnoff88-dev.github.io/
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+Publicado em https://linnoff88-dev.github.io/arckhe-arquiteto-agentes-contabil/
